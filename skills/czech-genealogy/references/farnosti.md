@@ -1,6 +1,6 @@
 # Ověřená přiřazení obcí k farnostem a knihám
 
-Obec často nemá vlastní knihu – hledej farnost a v tabulce knih sloupec „Lokality“. Knihy jedné farnosti bývají rozdělené podle skupin obcí a ročníků. Seznam je doplňován z praxe; ověřeno v říjnu 2026.
+Obec často nemá vlastní knihu – hledej farnost a v tabulce knih sloupec „Lokality“. Knihy jedné farnosti bývají rozdělené podle skupin obcí a ročníků. Seznam je doplňován z praxe; ověřeno v říjnu a listopadu 2026.
 
 ## SOA Praha – eBadatelna
 | Obec | Farnost / kniha | Poznámka |
@@ -11,15 +11,25 @@ Obec často nemá vlastní knihu – hledej farnost a v tabulce knih sloupec „
 | Ostrov (u Veliše) | Veliš | podle eBadatelny se zde oddávaly nevěsty z Ostrova |
 | Brodce | Horky nad Jizerou – Horky 06 (narození 1739–1769, bez rejstříku), Horky 14 (sňatky 1739–1789, bez rejstříku), Horky 13 (narození 1859–1869), Horky 22 (sňatky 1875–1901) | v 18. století zápisy s nadpisem obce; farář psán „brodecký“ |
 | Dobrovice (městečko) | Dobrovice – Dobrovice 03 (narození 1744–1787), 07 (sňatky 1744–1788), 08 (sňatky 1789–1817, po obcích); rejstříky Dobrovice 27 (N/O 1744–1795), 28 (N/O/Z 1796–1850) | rejstříky mohou mít chybný rok i folio ±2 |
-| Sloveč | Králův Městec – Městec Králové 20/21 (narození Sloveč 1839–1902), 25 (sňatky Sloveč + Střihov) | |
-| Vinice (u Králova Městce) | Králův Městec – Městec Králové 40 (sňatky jen Vinice 1877–1949) | |
+| Sloveč | Králův Městec – Městec Králové 07 (= kniha „G“, narození 1798–1820, oddíl Sloveč od snímku 224 = 1811), 08 (narození 1821–1838, oddíl Sloveč od snímku 203), 20/21 (narození Sloveč 1839–1902), 13 (sňatky 1784–1849 vč. Sloveče, bez členění po obcích), 25 (sňatky Sloveč + Střihov), 16 (zemřelí 1810–1863, Sloveč samostatný oddíl), 34 (zemřelí 1864–1940); indexy: narození Městec Králové 32 (1784–1839, sloupec kniha G = MK 07, H = MK 08), sňatků 30 (1685–1940), zemřelých 31 (1792–1940, Ř psáno „Rz“ za oddílem R) | MK 07: folio = snímek + 3; MK 13: folio = snímek − 3; MK 16: strana z indexu = 2 × snímek + 14/15. Příjmení Řehák a Říbek se ve Slovči střídají („Říbek (j. Řehák)“). |
+| Vinice (u Králova Městce) | Králův Městec – Městec Králové 23 (narození Vinice 1820–1876), 26 (sňatky Vinice 1838–1876, řídké, 2–5 zápisů na dvoustranu), 40 (sňatky jen Vinice 1877–1949) | |
 | Mečíř | Bošín – katolická narození online jen do 1862 (Bošín 02, 06); sňatky Bošín 15 (Mečíř 1866–1949); evangelíci Bošín-ev 08 | |
 | Vestec (okres Nymburk) | Chleby – sňatky Chleby 19 (Vestec 1837–1880, zápisy do 1881), Chleby 22 (Chleby a Vestec 1837–1921, Vestec od 1881); index sňatků Chleby 25 (tom IX = Chleby 19) | |
 | Čejetičky, Neuberk | Mladá Boleslav 70 (1864–1886), 74 (1886–1904), 75 (1904–1913) | po 1913 v knihách Mladé Boleslavi |
 | Čejetice | Mladá Boleslav 76 (1882–1915) | |
 | Mladá Boleslav – Podolec, Staré a Nové Město | městské knihy, např. Mladá Boleslav 20 (narození 1851–1861); římskokatolické sňatky 1938–1945 Mladá Boleslav 93 | Mladá Boleslav 93 je dvojjazyčná (německy/česky, český zápis druhý). Rejstříky čs 05/06 a oú 09/10/11 (oú = civilní matrika okresního úřadu) jsou samostatné knihy jen s rejstříkem. |
-| Bakov nad Jizerou | Bakov 09 (narození 1890. léta), 14 (sňatky 1880. léta), 22 (sňatky 1897–1949) | Bakov 22: snímek ≈ tištěná strana + 2 |
+| Bakov nad Jizerou | Bakov 09 (narození 1890. léta), 14 (sňatky 1859–1896), 22 (sňatky 1897–1949); indexy Bakov 17 (narození 1800–1943), 18 (sňatky 1800–1943, po písmenech a v nich po letech), 19 (zemřelí) | Bakov 22: snímek ≈ tištěná strana + 2 |
 | Drahelice | Nymburk 38 (narození, kniha jen pro Drahelice) | Drahelice uvádějí v lokalitách i knihy Kostomlaty nad Labem a Hořátev (evangelické) |
+
+## SOA Hradec Králové (Zámrsk) – ARON
+Turnovsko (okres Semily) je ve Sbírce matrik Východočeského kraje v Zámrsku, **ne v SOA Litoměřice** (tam z Turnova jen farnost Jenišovice a knihy po 1913).
+
+| Obec | Farnost / kniha | Poznámka |
+|---|---|---|
+| Nudvojovice (Turnov) | Turnov, filiální obvod Hruštice – narození sign. 5270 (1784–1795), 5271 (1792–2/1813, Nudvojovice snímky 91–94), 5806 (2/1814–1871, po obcích: Nudvojovice, Mašov, Pelešany, Kadeřavec, Konice; Nudvojovice snímky ~4–30); index N sign. 5812; sňatky 5822 (1804–2/1880), 5801 (celá farnost Turnov 1881–1899, index na konci, snímky 164–172); zemřelí 5274 (1813–1868) | 5806: snímek = strana v záhlaví + 3; 5271: snímek = pag./2 − 50; 5801: strana = snímek + 76. Zápisy Nudvojovic 2/1813–2/1814 chybí v obou knihách. |
+| Přepeře (u Turnova) | Přepeře – sňatky sign. 5101 (1784–1856, po obcích); index N/Z/O celé farnosti (Čtveřín, Doubí, Lažany, Ohrazenice, Přepeře, Příšovice) sign. 5103; narození 5098 (1784–1804) | 5101: strana = snímek − 29 |
+| Všeň | Všeň – sňatky sign. 5293 (1839–1863, po obcích vč. Břehů, Kacanov, Kadeřavce, Žďáru; bez indexu), 5291 (1715–1841 s indexem) | 5293: snímek 9 = pag. 12/13 (1846) |
+| Karlovice (u Turnova) | sign. 5803 (narození s indexem 1814–1881, Karlovice do 7/1881 snímky ~9–69, Svatoňovice od ~70); zemřelí 5808, 8760 (1881–1938); sňatky 5822 jen do 2/1879 | snímek = strana + 15; kniha sňatků Karlovice po 1881 v ARON není |
 
 ## SOA Třeboň – DigiArchiv
 | Obec | Kniha | Poznámka |
