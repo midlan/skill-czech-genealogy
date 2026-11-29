@@ -31,17 +31,20 @@ Postup pro sestavování rodokmenu z českých (a slovenských) pramenů. S uži
 | [references/cteni-zapisu.md](references/cteni-zapisu.md) | čtení zápisů: zkratky, poznámky na okraji, indexy, typické chyby; hledání sňatků a sourozenců |
 | [references/orchestrace.md](references/orchestrace.md) | delegování na čtecí subagenty, povinná kontrola jejich práce, šablona zadání |
 | [references/archive-reader.md](references/archive-reader.md) | instrukce pro čtecího agenta (jak najít knihu, stáhnout originál, číst, co vrátit) |
+| [references/stav-vyzkumu.md](references/stav-vyzkumu.md) | navázání v nové konverzaci: `STAV.md`, výzkumný deník `research_log.md`, `CLAUDE.md` projektu – pravidla a šablony |
 | [references/gramps.md](references/gramps.md) | úpravy `.gramps`: verzování, zdroje a citace, spolehlivost, štítky, místa a souřadnice, média, kmotři |
 
 Skripty: `scripts/archivy/` (portály archivů, převzato z sarsonj/rodokmen-skill, MIT), `scripts/souradnice_mapy.py` (souřadnice domů podle čísla popisného přes Mapy.com API).
 
 ## Pracovní postup
+0. **Navázání:** ve složce rodokmenu přečti `STAV.md` a konec `research_log.md` (když chybí, založ je – stav-vyzkumu.md); co už je prohledané, neopakuj.
 1. Ze známých údajů urči další krok: nejdřív **narození** osoby (uvede rodiče, prarodiče, často datum sňatku rodičů), pak **sňatek rodičů** (uvede data narození a rodiče snoubenců). Co je ještě na matrice (lhůty 100/75 let), řeš žádostí – viz matriky-a-archivy.md.
 2. Hledání v digitalizovaných matrikách proveď nástroji ze `scripts/archivy/`, ideálně přes **čtecí subagenty** (orchestrace.md). Prohlížeč jen jako záloha – kromě eBadatelny SOA Praha, která jde jen přes prohlížeč (nastroje-archivy.md). Když nemáš shell ani subagenty (např. chat), připrav uživateli prompt pro agenta podle šablony v orchestrace.md.
 3. **Validuj každý obrázek sám:** přečti originál, porovnej s přepisem čtecího agenta, oprav chyby (časté: povolání, jména obcí, svědci, roky a měsíce v poznámkách) a výslovně je uživateli uveď. Negativní nález platí jen pro skutečně přečtený rozsah.
 4. Doplň do rodokmenu podle gramps.md – vždy jako **novou verzi souboru** (`_v2`, `_v3`…), vstup nikdy nepřepisuj; validuj proti DTD a zkontroluj duplicitní handle a neplatné odkazy.
 5. Nové ověřené přiřazení obce k farnosti/knize doplň do farnosti.md (nebo ho navrhni správci skillu).
-6. Navrhni další kolo: kde je strom nejkratší a co je online dosažitelné; co vyžaduje žádost (matrika, SOkA, VÚA) a odhad ceny.
+6. **Zapiš kolo:** každé hledání (i neúspěšné, s přesným rozsahem) na konec `research_log.md`, aktualizuj „Rozpracováno“ v `STAV.md` a ulož spolu s novou verzí stromu.
+7. Navrhni další kolo: kde je strom nejkratší a co je online dosažitelné; co vyžaduje žádost (matrika, SOkA, VÚA) a odhad ceny.
 
 ## Nejdůležitější pravidla rodokmenu (podrobnosti v gramps.md)
 - Každý údaj má citaci se zdrojem v repozitáři a signaturou; spolehlivost: vysoká = matrika a úřední doklad, normální = rodinné podání nebo neověřený přepis, nízká = odvozené údaje, velmi nízká = hypotéza, velmi vysoká = jen DNA.
