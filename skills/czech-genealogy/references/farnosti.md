@@ -36,3 +36,15 @@ Turnovsko (okres Semily) je ve Sbírce matrik Východočeského kraje v Zámrsku
 | Obec | Kniha | Poznámka |
 |---|---|---|
 | Milevsko | Milevsko 16 (narození 1880–1886) | bez indexu |
+
+## ZA Opava – digi.archives.cz (jen prohlížeč)
+| Obec | Kniha | Poznámka |
+|---|---|---|
+| Moravská Ostrava (řkt. fara sv. Václav) | N: MO I 64 (1913–1916), MO I 65 (1916–1921), MO I 66 (1921–1927 – dosud na matrice ÚMOb Mor. Ostrava a Přívoz, není online); rejstřík N MO I 45 (1893–1932); O: MO I 46 (1900–1907), 47 (1907–1915), 48 (1915–1920), 49 (1920–1921), 58 (1921–1927); rejstřík O MO I 77 (1901–1949, hlavně Přívoz) | MO I 45: oddíl T snímky 212–218, po letech a místních částech, sloupec „strana“; MO I 65: snímek = list + 7; 5 zápisů na snímek |
+
+## Slovensko – FamilySearch (Slovakia Church and Synagogue Books)
+| Obec | Fara na FS | Poznámka |
+|---|---|---|
+| Klenov (okr. Prešov, Klembérk) | řeckokatolická Klenov, katalog 726332 (N/Z 1825–1897, O 1825–1898) | DGS 4406750, 4406751 |
+| Kunerad (okr. Žilina, Kenyered) | filiálka fary Konská (dcza.sk, ověřeno 2026-11-30); na FS Konská (katalog 760815, N 1890–1905, O 1800–1910) – pozor, FS ji může vést pod Liptó | |
+| Bánová (Žilina) | fara na FS není; Žilina (989108, N 1710–1895) nebo Rosina (767485, N 1867–1902) – nepotvrzeno | |
