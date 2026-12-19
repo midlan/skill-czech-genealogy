@@ -28,7 +28,7 @@ Všechna hledání, i neúspěšná. Nové řádky jen na konec. „Rozsah“ = 
 | 1 | 2026-01-01 | ARON 5806 (N Turnov, Nudvojovice) | snímky 4–22 celé | narození Václava Brunce | NENALEZENO (kniha začíná 2/1814) | — |
 | 2 | 2026-01-01 | eB Městec Králové 13, ID 8482 | snímek 225 | sňatek Řehák × Říbková | nalezeno 22. 2. 1830 | eB 8482/225 |
 ```
-Citace = název souboru skenu, nebo archiv + ID knihy/snímek, když se snímek neukládá (eBadatelna).
+Citace = název souboru skenu, u nálezu bez dokladu archiv + ID knihy/snímek a důvod, proč obrázek chybí (doplnit).
 
 ## Šablona `STAV.md`
 ```

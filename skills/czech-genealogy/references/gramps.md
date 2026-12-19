@@ -45,6 +45,7 @@ Kdy číst: vždy před úpravou souboru `.gramps`.
   - Totožné kopie se poznají podle **kontrolního součtu** (např. `sha256sum`, PowerShell `Get-FileHash`). Použij ho ke zjištění, zda už sken máš (před stažením/kopírováním), k seskupení kopií téhož snímku a ke kontrole, že se originál nezměnil.
   - Metadata do EXIF nepiš; autoritou pro to, kdo je na snímku, je Gramps.
 - **Fotografie osob** připoj přímo k osobě (`objref` za `eventref`, před `childof`); první v pořadí je hlavní. Fotky z mobilu bývají otočené jen příznakem EXIF, který některé generátory webu ignorují – kopii do médií otoč bezztrátově (`jpegtran -perfect -rotate`), zdrojový soubor neměň.
+- **Každá citace přečteného zápisu má médium** (pořadí možností: nastroje-archivy.md → Doklad ke každému zápisu). Citace bez obrázku najdeš jako citace bez `objref`.
 - Médium připoj **k citaci**; volitelně i **k osobě s výřezem** (region) jejího zápisu.
 - Archivy povolují kopie zpravidla jen pro soukromé studium – strom s obrázky nezveřejňuj (např. veřejný Gramps Web). Pro zálohu nebo přenos i s obrázky lze vytvořit **Gramps XML Package (`.gpkg`)**.
 
