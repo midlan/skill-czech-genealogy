@@ -1,6 +1,6 @@
 # Ověřená přiřazení obcí k farnostem a knihám
 
-Obec často nemá vlastní knihu – hledej farnost a v tabulce knih sloupec „Lokality“. Knihy jedné farnosti bývají rozdělené podle skupin obcí a ročníků. Seznam je doplňován z praxe; ověřeno v říjnu a listopadu 2026.
+Obec často nemá vlastní knihu – hledej farnost a v tabulce knih sloupec „Lokality“. Knihy jedné farnosti bývají rozdělené podle skupin obcí a ročníků. Seznam je doplňován z praxe; ověřeno od října do prosince 2026.
 
 ## SOA Praha – eBadatelna
 | Obec | Farnost / kniha | Poznámka |
@@ -47,4 +47,5 @@ Turnovsko (okres Semily) je ve Sbírce matrik Východočeského kraje v Zámrsku
 |---|---|---|
 | Klenov (okr. Prešov, Klembérk) | řeckokatolická Klenov, katalog 726332 (N/Z 1825–1897, O 1825–1898) | DGS 4406750, 4406751 |
 | Kunerad (okr. Žilina, Kenyered) | filiálka fary Konská (dcza.sk, ověřeno 2026-11-30); na FS Konská (katalog 760815, N 1890–1905, O 1800–1910) – pozor, FS ji může vést pod Liptó | |
-| Bánová (Žilina) | fara na FS není; Žilina (989108, N 1710–1895) nebo Rosina (767485, N 1867–1902) – nepotvrzeno | |
+| Bánová (Žilina; Bánfalva, Bánfalu, Baanfalva, 1918 Zsolnabánfalva) | farnost **Lietava** (ověřeno v zápisech 1847–1918, pro rok 1920 potvrdila fara Žilina-Bánová) | mladší krsty než 1912: fara Lietava |
+| Lietava (okr. Žilina; na FS jako „Ljethava“) – i Bánová, Bitarová, Brezany, Hôrky (Hvorky), Svinná, Babkov, Podhorie, Lehota, Závadka | katalog 762308: DGS 4945158 (krsty 1725–1845), **4945159** (krsty 1846–1912, sobáše 1846–1925, úmrtia 1725–1799), 4945160 (úmrtia 1799–1821, 1853–1900) | 4945159, krsty snímky 1–525: 1856 = 45, 1861 = 64, 1866 = 86, 1870 = 105, samostatná kniha pro Bánovou a okolí 1892–1898 = asi 317–333; sobáše 526–645: 1847 = 537, 1856 = 555, 1861 = 564, 1881 = 586, 1889 = 591, 1895 = 597, 1918 = 628, 1925 = 643; rodiče snoubenců v sobáších 1847–1889 neuvedeni |

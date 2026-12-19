@@ -24,6 +24,14 @@ Pravidla pro nástroje:
 - Když nástroj selže kvůli změně portálu, popiš chybu, přepni na prohlížeč (viz [archive-reader.md](archive-reader.md)) a navrhni uživateli nahlásit problém v upstreamu.
 - **Prohlížeč (Chrome)** je jen záložní cesta: Litoměřice/Opava (najít knihu), MZA Brno – Acta Publica, FamilySearch, MyHeritage a portály bez nástroje. **Výjimka: eBadatelna SOA Praha jde jen přes prohlížeč.**
 
+## FamilySearch v prohlížeči
+- Uživatel musí být přihlášen ve svém Chromu; nikdy se nepřihlašuj. Slovenské matriky: kolekce 1554443 (Slovakia, Church and Synagogue Books).
+- **Vyhledávání v indexu:** místo zadávej v podobě, kterou používá index (stará maďarská/latinská, např. „Ljethava“, ne „Lietava“) – s dnešním názvem hledání často nevrátí nic. Uveď i rozmezí let a filtr kolekce `f.collectionId=1554443`.
+- **Vyhledávání je neúplné:** část zápisů najde jen tabulka indexu přímo pod snímkem („Indexované údaje ze snímku“). Negativní výsledek hledání proto nic neznamená; projdi tabulky snímek po snímku a filtruj příjmení. Čtení tabulky skriptem ve stránce jde po dávkách asi 7–9 snímků (limit 45 s). Snímky bez tabulky se musí přečíst vizuálně.
+- Index je jen vodítko (chybná příjmení, rodiče zaměnění s kmotry): každý nález přečti na originálu.
+- Číslo snímku lze přepsat v poli vlevo nahoře a potvrdit Enterem; tlačítko „Stáhnout“ uloží originál do Downloads jako `<ID snímku>.jpg`. Do citace dej číslo DGS, snímek, číslo zápisu a načtenou adresu `ark:`.
+- Jeden film obsahuje víc knih (položky): nejdřív si zapiš, na kterých snímcích začínají krsty, sobáše a úmrtia a které roky pokrývají.
+
 ## eBadatelna SOA Praha v prohlížeči
 - Uživatel je přihlášen ve svém Chromu (`claude --chrome` / `/chrome`); nikdy se nepřihlašuj a neměň účet. Čtecí agent (Sonnet) pracuje ve vlastní záložce, paralelně nanejvýš 1–2 (sdílený prohlížeč). Jednu záložku nech vždy otevřenou: zavření původní záložky může zrušit celou skupinu záložek.
 - Vyhledávací stránka: napiš „<obec> - obec“ a klikni na jediný návrh až po otevření nabídky (dřívější klik trefí starou tabulku výsledků a otevře nechtěné knihy v nových záložkách). Text výsledků (`get_page_text`) se může o jedno hledání opožďovat – po ~2 s ho přečti znovu. Filtr let platí, ale hodnoty v polích zůstávají z minula – při každém hledání zadej znovu oba roky. ID knihy je u většiny knih `matrikaId` z odkazu, ne vždy – ověř ho v adrese otevřené záložky.

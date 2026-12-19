@@ -11,6 +11,10 @@ Kdy číst: vždy před čtením a ověřováním zápisu.
 - „Dcera Marie, dcery Jana X“ bez otce = nemanželské dítě; uvedení „rodiče“ jsou ve skutečnosti prarodiče. Otec se může „přihlásit“ (podpis se svědky).
 - Příjmení vdovy: „Čapková roz. Žimová“ = Čapková po prvním muži.
 - Varianty příjmení i v jednom zápisu (Landr/Lander, Brejla/Breyla, Štohr/Štor) – hledej všechny.
+- **Přídomky (Slovensko):** kde v obci žilo víc rodin stejného příjmení, rozlišuje je druhé jméno („Kováč Horný“, „Kováč Mlynár“). Táž osoba bývá zapsaná příjmením, přídomkem i oběma – hledej pod všemi a přídomek uveď jako Also Known As.
+- **Dvě děti stejného jména u týchž rodičů:** starší zpravidla zemřelo dřív, než se narodilo mladší. Než křest přiřadíš, projdi i následující roky, porovnej věk při sňatku a ověř úmrtí staršího.
+- **Prohozené sloupce:** písař občas zapsal kmotry do sloupce rodičů a opravil to jen poznámkou („Parentes“, „Patrini“, čísla 1./2.); index opravu nezachytí. Nápadné jsou dva zápisy se stejnými rodiči krátce po sobě.
+- Maďarské zápisy (Slovensko, 40. léta 19. st.): „B. F.“ / „B. L.“ = svobodný mládenec / dívka, „B. Özv.“ = vdovec/vdova, „boldogúlt X felesége“ = vdova po zemřelém X, „született“ = rozená, „falusi(ak)“ = venkovan(é), „ugyan az/azok“ = týž/titíž, „-kán/-kén“ u čísla = dne.
 - „Skadlec/tkadlec“ = tkadlec; dobové tvary míst (Hradiště = Mnichovo Hradiště).
 - Měsíc bývá uveden jen u prvního zápisu bloku; datum vždy ověř v samotném zápisu, ne jen v hlavičce nebo indexu. Narození bývá 0–3 dny před křtem.
 - **Indexy:** řazené podle počátečního písmene, uvnitř písmene chronologicky (projdi celý oddíl písmene). Index sňatků obvykle vede ženicha. Rok v indexu občas nesouhlasí se zápisem.

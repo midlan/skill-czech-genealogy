@@ -38,12 +38,13 @@ Kdy číst: vždy před úpravou souboru `.gramps`.
   - `1881-09-12_N_Malinovsky-Karel_SOATrebon-Milevsko16-s057.jpg`
   - `1953-05-13_N_Malinovsky-Karel_MatrikaMB-N5-str214.jpg`
   - `1974-12-18_RL_Davidek-Robert_rodinny-archiv.jpg`
-  - Typ: `N` narození, `O` oddaní, `Z` zemřelí, `RL` rodný list, `DV` doslovný výpis, `OSV` osvojení (dodatečný zápis), `VUA` vojenský archiv, `DOK` jiný dokument. Datum = datum události; u sňatku obě příjmení.
+  - Typ: `N` narození, `O` oddaní, `Z` zemřelí, `RL` rodný list, `DV` doslovný výpis, `OSV` osvojení (dodatečný zápis), `VUA` vojenský archiv, `DOK` jiný dokument, `FOTO` fotografie osoby (bez známého data začíná název `bez-data_`). Datum = datum události; u sňatku obě příjmení.
   - **Jeden soubor = jedna událost.** Je-li na stejné dvoustraně další zápis, vytvoř **kopii** pojmenovanou podle té události (celá dvoustrana, žádný výřez). Kopie mají stejnou koncovku zdroje, takže při řazení leží vedle sebe.
   - **Jednou vytvořený název se nikdy nemění** – Gramps odkazuje cestou a přejmenování by rozbilo odkazy. Nový nález = nová kopie.
   - **Originály nikdy neupravuj** (ořez, otočení, kontrast); výřezy dělej v Gramps jako region.
   - Totožné kopie se poznají podle **kontrolního součtu** (např. `sha256sum`, PowerShell `Get-FileHash`). Použij ho ke zjištění, zda už sken máš (před stažením/kopírováním), k seskupení kopií téhož snímku a ke kontrole, že se originál nezměnil.
   - Metadata do EXIF nepiš; autoritou pro to, kdo je na snímku, je Gramps.
+- **Fotografie osob** připoj přímo k osobě (`objref` za `eventref`, před `childof`); první v pořadí je hlavní. Fotky z mobilu bývají otočené jen příznakem EXIF, který některé generátory webu ignorují – kopii do médií otoč bezztrátově (`jpegtran -perfect -rotate`), zdrojový soubor neměň.
 - Médium připoj **k citaci**; volitelně i **k osobě s výřezem** (region) jejího zápisu.
 - Archivy povolují kopie zpravidla jen pro soukromé studium – strom s obrázky nezveřejňuj (např. veřejný Gramps Web). Pro zálohu nebo přenos i s obrázky lze vytvořit **Gramps XML Package (`.gpkg`)**.
 
