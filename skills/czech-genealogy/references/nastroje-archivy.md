@@ -11,7 +11,7 @@ Nástroje ve složce `scripts/archivy/` (převzaté z projektu sarsonj/rodokmen-
 | SOA Plzeň – Porta fontium | `portafontium.py fara <fara>` → `info <kniha>` (u knih po vesnicích folia obcí) → `snimek <kniha> <snímek> <soubor.jpg>` | Obec → fara nástroj nehledá (stránka `portafontium.eu/searching/register?search_api_views_fulltext_1=<obec>`). Snímek ≈ folio. |
 | SOA Zámrsk – ARON | `aron_search.py "Obec[,Fara]"` → `aron_img.py <apu_id> info` → `aron_img.py <apu_id> <snímek> 0 <soubor.jpg>` (0 = plné rozlišení, 1 = poloviční na orientaci) | Stejnojmenné obce zužuj čárkou („Vinice,Hořice“). |
 | SOA Litoměřice | `soal_zoomify.py <cesta> 0 <soubor.jpg>` | Knihu a cestu k obrázkům najdi v prohlížeči, snímky pak jen nástrojem. **Po ~100 rychlých požadavcích na aplikaci blokace na 30 min.** |
-| ZA Opava | **nástrojem ne** | Obrázkový server images.archives.cz vrací skriptům (curl, urllib) místo dlaždic zástupný obrázek „DOČASNĚ BLOKOVÁNO / TEMP BLOCKED“ s **HTTP 200** (ověřeno 30. 11. 2026) a `ImageProperties.xml` dává 404. Čtení jen v prohlížeči (Claude in Chrome), CAPTCHU řeší uživatel; denní limity. `zoomify_vyrez.py` (bezztrátový výřez z dlaždic přes jpegtran) má kontrolu na zástupný obrázek. |
+| ZA Opava | **nástrojem ne** | Obrázkový server images.archives.cz vrací skriptům (curl, urllib) místo dlaždic zástupný obrázek „DOČASNĚ BLOKOVÁNO / TEMP BLOCKED“ s **HTTP 200** (ověřeno 30. 11. 2026) a `ImageProperties.xml` dává 404. Čtení jen v prohlížeči (Claude in Chrome), CAPTCHU řeší uživatel; denní limity. `zoomify_vyrez.py` (bezztrátový výřez z dlaždic přes jpegtran) má kontrolu na zástupný obrázek. Originální dlaždice bez dalšího dotazu na server: `chrome_cache_dlazdice.py` (viz níže). |
 | AHMP Praha | `ahmp_search.sh "Farnost"` → `ahmp_scan.py <XID> <snímek> <soubor.jpg>` | Nový digi.ahmp.cz nepoužívat (ochrana proti robotům). |
 | Pražské policejní přihlášky 1850–1914 | `policie_prihlasky.py <Příjmení> [Jméno] [od] [do]`, `karta …` | Nepokrývá předměstí samostatná do 1922 (Smíchov, Vinohrady, Žižkov, Karlín). |
 | Noviny | `kramerius.py '<SOLR dotaz>'` (NK ČR), `anno.py '"Jméno"' od do` (rakouské noviny, jména německy), `anno_snap.py` | Jen vodítka, ztotožňuj podle více údajů. |
@@ -23,6 +23,13 @@ Pravidla pro nástroje:
 - Podpříkaz `svazek` zapisuje do `data/svazky.json` v pracovní složce (formát projektu rodokmen-skill) – v tomto workflow ho nepotřebuješ, citace patří do Gramps.
 - Když nástroj selže kvůli změně portálu, popiš chybu, přepni na prohlížeč (viz [archive-reader.md](archive-reader.md)) a navrhni uživateli nahlásit problém v upstreamu.
 - **Prohlížeč (Chrome)** je jen záložní cesta: Litoměřice/Opava (najít knihu), MZA Brno – Acta Publica, FamilySearch, MyHeritage a portály bez nástroje. **Výjimka: eBadatelna SOA Praha jde jen přes prohlížeč.**
+
+## Dlaždice z mezipaměti Chrome (Zoomify, hlavně ZA Opava)
+Když portál vydává snímek jen prohlížeči, dostaneš originální data z toho, co si uživatelův Chrome **už sám načetl**: `chrome_cache_dlazdice.py` čte diskovou mezipaměť (jen Windows, formát blockfile, i za běhu Chrome) a neposílá žádný požadavek na server. Čtení mezipaměti je ověřené, **na skutečných dlaždicích zatím nevyzkoušeno**.
+1. V prohlížeči otevři snímek a projdi oblast zápisu v plném přiblížení (`Z.Viewport.zoomAndPanToView(x, y, 1)` po krocích `Z.viewerW` × `Z.viewerH`, pauza aspoň 3 s). Platí denní limity portálu; objeví-li se cedule o blokaci, přestaň.
+2. `Z.imagePath` končí na `<uuid>.jpg`; spusť `python -I -X utf8 …/chrome_cache_dlazdice.py "<User Data>\<profil>\Cache\Cache_Data" <uuid>.jpg <složka>`. Uloží `<úroveň>-<x>-<y>.jpg`, vypíše chybějící dlaždice a upozorní na zástupný obrázek.
+3. Slepení bez rekomprese (`jpegtran` z libjpeg-turbo 3, dlaždice 256 px): `jpegtran -copy none -crop <šířka>x<výška>+0+0 -outfile out.jpg <levá horní dlaždice>` vytvoří plátno, každou další dlaždici přidej `jpegtran -copy none -drop +<dx>+<dy> <dlaždice> -outfile next.jpg out.jpg`, kde dx/dy = (x − x0) · 256 / (y − y0) · 256. Výsledek si prohlédni.
+4. Když skript nic nenajde, server nejspíš ukládání zakazuje (`no-store`): zůstaň u výřezu obrazovky a nic neobcházej (žádné podvržené hlavičky, cookies ve skriptu ani vlastní `fetch` ze stránky).
 
 ## FamilySearch v prohlížeči
 - Uživatel musí být přihlášen ve svém Chromu; nikdy se nepřihlašuj. Slovenské matriky: kolekce 1554443 (Slovakia, Church and Synagogue Books).
