@@ -41,11 +41,14 @@ Turnovsko (okres Semily) je ve Sbírce matrik Východočeského kraje v Zámrsku
 | Obec | Kniha | Poznámka |
 |---|---|---|
 | Moravská Ostrava (řkt. fara sv. Václav) | N: MO I 64 (1913–1916), MO I 65 (1916–1921), MO I 66 (1921–1927 – dosud na matrice ÚMOb Mor. Ostrava a Přívoz, není online); rejstřík N MO I 45 (1893–1932); O: MO I 46 (1900–1907), 47 (1907–1915), 48 (1915–1920), 49 (1920–1921), 58 (1921–1927); rejstřík O MO I 77 (1901–1949, hlavně Přívoz) | MO I 45: oddíl T snímky 212–218, po letech a místních částech, sloupec „strana“; MO I 65: snímek = list + 7; 5 zápisů na snímek |
+| Lipina (dnes část Šenova, dříve „okres Frýdek“) | řkt. fara **Slezská (Polská) Ostrava**: N SO VII 17 (1882–1886, rejstříky po ročnících na konci knihy, snímky 241–245 pro 1882), O SO VII 18 (1859–1884), SO VII 31 (1900–1913) | SO VII 31: snímek 116 = únor 1906, 12 zápisů na snímek |
+| CV XI 2, CV XII 1 (sbírka ZA Opava) | CV XI 2 = Místek, řídký rejstřík sňatků 1872–1920; CV XII 1 = sňatky osob bez vyznání 1900–1920 (asi 4 ročně) | pro katolíky irelevantní |
 
 ## Slovensko – FamilySearch (Slovakia Church and Synagogue Books)
 | Obec | Fara na FS | Poznámka |
 |---|---|---|
 | Klenov (okr. Prešov, Klembérk) | řeckokatolická Klenov, katalog 726332 (N/Z 1825–1897, O 1825–1898) | DGS 4406750, 4406751 |
-| Kunerad (okr. Žilina, Kenyered) | filiálka fary Konská (dcza.sk, ověřeno 2026-11-30); na FS Konská (katalog 760815, N 1890–1905, O 1800–1910) – pozor, FS ji může vést pod Liptó | |
+| Kunerad (okr. Žilina, Kenyered) | filiálka fary Konská (dcza.sk, ověřeno 2026-11-30); na FS Konská (katalog 760815): DGS 4945043 (N a O 1750–1799), **4945044** (N 1784–1890), **4945045** (N 1890–1905, O 1800–1910, Z 1843–1915) – pozor, FS ji může vést pod Liptó | 4945044: N 1797 = 120, 1834 = 400, 1854 = 480, 1864 = 559, 1873 = 636, 1879 = 684, 1888 = 762; položka 4 začíná na snímku 491. 4945045: O 1818 = 160, 1839 = 180, 1855 = 203, 1862 = 214, 1876 = 240, 1886–1902 = 255–278 |
+| Klenov (okr. Prešov; FS „Klenov, Sáros, Hungary“, Klembérk, Klembarok) | **řeckokatolická** fara Klenov, FS katalog 726332: film 1792755 = DGS 4406750 (položky 3–5: N, O, Z 1825–1898 a druhopisy 1864–1895), 1792756 (O 1893–1895, Z 1866–1894); originály ŠOA Levoča | po 1898 online nic; viewer Klenova = snímek filmu − 125 |
 | Bánová (Žilina; Bánfalva, Bánfalu, Baanfalva, 1918 Zsolnabánfalva) | farnost **Lietava** (ověřeno v zápisech 1847–1918, pro rok 1920 potvrdila fara Žilina-Bánová) | mladší krsty než 1912: fara Lietava |
 | Lietava (okr. Žilina; na FS jako „Ljethava“) – i Bánová, Bitarová, Brezany, Hôrky (Hvorky), Svinná, Babkov, Podhorie, Lehota, Závadka | katalog 762308: DGS 4945158 (krsty 1725–1845), **4945159** (krsty 1846–1912, sobáše 1846–1925, úmrtia 1725–1799), 4945160 (úmrtia 1799–1821, 1853–1900) | 4945159, krsty snímky 1–525: 1856 = 45, 1861 = 64, 1866 = 86, 1870 = 105, samostatná kniha pro Bánovou a okolí 1892–1898 = asi 317–333; sobáše 526–645: 1847 = 537, 1856 = 555, 1861 = 564, 1881 = 586, 1889 = 591, 1895 = 597, 1918 = 628, 1925 = 643; rodiče snoubenců v sobáších 1847–1889 neuvedeni |
