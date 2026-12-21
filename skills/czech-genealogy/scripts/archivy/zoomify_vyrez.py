@@ -102,12 +102,17 @@ def main():
             sys.exit("Všechny dlaždice jsou totožné – server vrací zástupný obrázek (ZA Opava: „DOČASNĚ BLOKOVÁNO / TEMP "
                      "BLOCKED“ s HTTP 200 pro neprohlížečové klienty). Nástroj tu nepoužívej, nic neobcházej.")
         cur = os.path.join(d, "out.jpg")
-        # plátno na celé dlaždice (okrajové dlaždice bývají dorovnané na plnou velikost – ZA Opava),
-        # vkládání ostatních (-drop) beze změny DCT dat, nakonec bezztrátový ořez od levého horního rohu na rozměr snímku
+        # plátno na celé dlaždice, vkládání ostatních (-drop) beze změny DCT dat, nakonec bezztrátový ořez
+        # od levého horního rohu na rozměr snímku. Okrajové dlaždice bývají menší než T (ZA Opava): -drop by z nich
+        # vynechal neúplný blok 8 px, proto je nejdřív bezztrátově rozšířit na T × T (-crop za okraj data zachová).
         nxt = os.path.join(d, "next.jpg")
+        pad = os.path.join(d, "pad.jpg")
         subprocess.run([J, "-copy", "none", "-crop", f"{(x1 - x0) * T}x{(y1 - y0) * T}+0+0", "-outfile", cur, tiles[0][2]],
                        check=True)
         for tx, ty, f in tiles[1:]:
+            if (tx + 1) * T > W or (ty + 1) * T > H:
+                subprocess.run([J, "-copy", "none", "-crop", f"{T}x{T}+0+0", "-outfile", pad, f], check=True)
+                f = pad
             subprocess.run([J, "-copy", "none", "-drop", f"+{(tx - x0) * T}+{(ty - y0) * T}", f, "-outfile", nxt, cur],
                            check=True)
             os.replace(nxt, cur)
