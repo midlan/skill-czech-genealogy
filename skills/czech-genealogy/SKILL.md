@@ -48,6 +48,7 @@ Skripty: `scripts/archivy/` (portály archivů, převzato z sarsonj/rodokmen-ski
 
 ## Nejdůležitější pravidla rodokmenu (podrobnosti v gramps.md)
 - Každý údaj má citaci se zdrojem v repozitáři a signaturou; spolehlivost: vysoká = matrika a úřední doklad, normální = rodinné podání nebo neověřený přepis, nízká = odvozené údaje, velmi nízká = hypotéza, velmi vysoká = jen DNA.
+- **Každý záznam má vždy podkladový dokument:** snímek zápisu (nebo jiný doklad) uložený v médiích a připojený k citaci (pořadí možností v nastroje-archivy.md → Doklad ke každému zápisu; požadavky projektu na kvalitu dokladu jsou v jeho `CLAUDE.md`).
 - Štítky `ověřeno`, `hypotéza`, `k dohledání`.
 - Místa v hierarchii stát → kraj → okres → obec → část obce → číslo popisné.
 - Originály snímků: název `<datum>_<typ>_<příjmení>_<zdroj>.jpg`, jeden soubor = jedna událost (jinak kopie), názvy se nikdy nemění, originály se neupravují, duplicity podle kontrolního součtu.

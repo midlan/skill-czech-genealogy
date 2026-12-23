@@ -63,7 +63,10 @@ class Cache:
         fnum = (addr >> 16) & 0xFF
         start = addr & 0xFFFF
         bs = BLOCK[typ]
-        data = s.raw("data_%d" % fnum)
+        try:
+            data = s.raw("data_%d" % fnum)
+        except FileNotFoundError:   # neplatný záznam (zbytek po smazaném) ukazuje na neexistující soubor
+            return None
         off = HDR + start * bs
         return data[off:off + min(size, n * bs)]
 
@@ -88,7 +91,7 @@ def main():
         if long_key & 0x80000000:
             key = c.read(long_key, key_len)
         else:
-            key = e[96:96 + min(key_len, 160)]
+            key = d1[off + 96:off + 96 + key_len]   # klíč delší než 160 B pokračuje v dalších blocích záznamu
         if not key:
             continue
         key = key.decode("latin-1")
