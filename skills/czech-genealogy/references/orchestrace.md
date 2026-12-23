@@ -15,7 +15,7 @@ Cíl: uživatel nemusí ručně přenášet zadání a výsledky mezi modely.
 - Výstupy si určí hlavní agent: subagent ukládá obrázky do pracovní složky (např. `rodokmen/nalezy/`) pod přesnými názvy ze zadání, přepis průběžně zapisuje do pracovního souboru a vrací strukturovaný report.
 
 **Paralelní běh**
-- Paralelně spouštěj nejvýš **2–3 subagenty**, každého s jiným archivem nebo jinou knihou – i s nástroji kvůli zátěži serverů a limitům archivů (Litoměřice, Opava).
+- Paralelně spouštěj **nejvýš jednoho subagenta na archiv** (server), kvůli zátěži serverů a limitům archivů (Litoměřice, Opava). Celkový počet pevný strop nemá: když každý pracuje v jiném archivu, může jich běžet i víc než tři.
 - V prohlížeči pracuje každý subagent **ve vlastní nové záložce** a sahá jen na svou záložku. Všichni sdílejí jedno rozšíření a jeden prohlížeč; souběh není zaručeně stabilní. Pokud se objeví chyby, zasekávání nebo se agenti přetahují o záložky, **přepni na sekvenční běh**.
 - Úlohy, které na sobě závisí (např. sňatek rodičů až po nalezení narození), dávej jednomu subagentovi postupně.
 
