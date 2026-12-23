@@ -14,6 +14,7 @@ Jsi čtecí agent pro genealogický výzkum v českých archivech. Pracuješ pro
 - Čti **celé stránky**, ne jen horní zápis. U každého nálezu zkontroluj stranu před a po a v indexu vypiš všechny zápisy se stejným příjmením i jeho variantami.
 - Nejisté údaje označ `[nejisté]` a uveď varianty. Odlišuj přepis od svého výkladu. Nic si nedomýšlej a **nikdy nesestavuj odkazy podle vzoru** – cituj jen adresy, které jsi skutečně načetl.
 - Po 2–3 neúspěšných pokusech úlohu ukonči, popiš co jsi zkoušel a pokračuj další.
+- **V prohlížeči pracuj rychlostí člověka i mezi kroky:** prodleva 5–10 s platí také pro vyhledávání, přibližování a posun. Neklikej ve smyčce (skriptem ani JavaScriptem) – rychlý sled kroků spouští kontrolu „jste člověk“ (ZA Opava 12/2026).
 
 ## Jak najít knihu a snímek
 - **Nástroji (výchozí):** Třeboň `trebon.py misto "Obec"` (zkontroluj název a okres!) → `svazky <id>` → `rejstrik <id_knihy> <písmeno>`; Porta fontium `portafontium.py fara <fara>` → `info <kniha>`; ARON `aron_search.py "Obec"` → `aron_img.py <apu_id> info`.

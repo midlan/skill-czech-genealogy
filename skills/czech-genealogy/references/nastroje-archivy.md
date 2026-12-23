@@ -36,7 +36,7 @@ Obrázky na portálech, které skripty blokují, **nestahuj přímým voláním*
 Export síťového provozu obsahuje přesně ty bajty, které server poslal Chromu, i když zakazuje ukládání do mezipaměti (ověřeno na eBadatelně 12/2026: 41 snímků; dva, které už byly stažené dřív, vyšly bajtově shodné).
 1. Uživatel v záložce, se kterou agent pracuje, otevře **F12 → Network**, zapne **Preserve log** a nechá nástroje otevřené. Filtr není nutný; export se jím ale řídí, proto musí propustit hledané obrázky (eBadatelna: `scanImage`).
 2. Agent otevírá jen potřebné snímky (`/d/<ID>/<snímek>`) s pauzou 8–10 s, po dávkách asi 13; při první známce blokace přestane.
-3. Uživatel zvolí **Export HAR (sanitized)** (šipka dolů), počká na uložení a seznam vymaže.
+3. Uživatel zvolí **Export HAR (sanitized)** (šipka dolů), počká na uložení a seznam vymaže. Exportovat po asi 30 snímcích: příliš dlouhý záznam (12/2026, předchozí export měl 354 MB a záznam dál rostl) Chrome uložil jako soubor s **0 B** – pak záznam vymazat a snímky otevřít znovu.
 4. `python -I -X utf8 …/har_obrazky.py <soubor.har> <pracovní složka> [část adresy]`. Zkontroluj, že na snímku je citovaný zápis, a ulož ho do médií. HAR pak smaž.
 
 ## Dlaždice z mezipaměti Chrome (Zoomify, hlavně ZA Opava)
