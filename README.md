@@ -41,7 +41,7 @@ tmp=$(mktemp -d) && git -C "$tmp" clone https://github.com/midlan/skill-czech-ge
 
 Repozitář se naklonuje do prázdné dočasné složky, takže příkaz funguje bez ohledu na to, jak git pojmenovává klonované složky. Po zkopírování se dočasná složka smaže.
 
-Nástroje pro archivy potřebují Python 3 a [ImageMagick](https://imagemagick.org) (Windows: `winget install ImageMagick.ImageMagick`). Chrome (`claude --chrome` nebo příkaz `/chrome`) je potřeba jen pro portály bez nástroje (MZA Brno, vyhledání knihy v Litoměřicích a Opavě, FamilySearch); přihlašujete se vždy sami. Jako hlavní model zvolte Opus (`/model`). Čtecí subagenti běží na modelu Sonnet. Paralelně doporučujeme nejvýš 2–3 subagenty, každý ve vlastní záložce; při potížích přepněte na sekvenční běh.
+Nástroje pro archivy potřebují Python 3 a [ImageMagick](https://imagemagick.org) (Windows: `winget install ImageMagick.ImageMagick`). Chrome (`claude --chrome` nebo příkaz `/chrome`) je potřeba jen pro portály bez nástroje (MZA Brno, vyhledání knihy v Litoměřicích a Opavě, FamilySearch); přihlašujete se vždy sami. Jako hlavní model zvolte Opus (`/model`). Čtecí subagenti běží na modelu Sonnet. Paralelně doporučujeme nejvýš jednoho subagenta na archiv, každý ve vlastní záložce; při potížích přepněte na sekvenční běh.
 
 ## Použití
 
